@@ -1,0 +1,6 @@
+{
+  "name": "Car Live",
+  "description": "Fast-paced three-lane arcade highway dodging game with smooth controls, rising speed, and local high-score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
